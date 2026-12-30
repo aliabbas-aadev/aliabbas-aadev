@@ -81,6 +81,7 @@ I don't just want to use technology — **I want to understand how it works and 
 | Project | What it is | Stack |
 |---|---|---|
 | [**Vector Lab**](https://github.com/aliabbas-aadev/vector-lab) | Interactive Cartesian vector visualiser with mathematics compiled from C to WebAssembly. | C · Emscripten · WebAssembly · JavaScript · SVG |
+| [**HousePay**](https://github.com/aliabbas-aadev/House-Management-System) | Household budgeting and shared-wallet application with role-based permissions, transaction history and installable PWA support. | Next.js · TypeScript · Tailwind CSS · Supabase · PostgreSQL |
 | [**AA Developers**](https://www.aadevelopers.online/) | Company website showcasing software engineering services, selected work and the Academy initiative. | Astro · TypeScript · Cloudflare · PostgreSQL |
 | [**Personal Portfolio**](https://aliabbas.aadevelopers.online/) | My online portfolio and professional work. | Web Development · Responsive Design |
 | **SGC Wapda Town LMS / ERP** | Educational management platform with role-based access for administrators, teachers and students. | Next.js · TypeScript · Supabase · PostgreSQL |
@@ -97,6 +98,18 @@ I don't just want to use technology — **I want to understand how it works and 
 - Horizontal and vertical vector components returned from native code
 - SVG coordinate plane with an arrow, angle arc and projection lines
 - Static hosting support; no backend or external API required
+
+### 💳 HousePay
+
+> A household expense management system for tracking budgets, shared funds and individual balances.
+
+- Three-tier role-based access control, with different permissions for household contributors, managers and members
+- PostgreSQL transaction functions with row locking and idempotency safeguards
+- Monthly budget planning, recurring expenses and transaction history
+- Mobile-first fintech-style interface with dark and light themes
+- Installable Progressive Web App (PWA)
+
+**[View source code on GitHub](https://github.com/aliabbas-aadev/House-Management-System)**
 
 ### 🏗️ AA Developers
 
